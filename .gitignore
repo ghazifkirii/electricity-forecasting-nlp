@@ -1,0 +1,27 @@
+﻿*.csv
+*.txt
+*.dll
+*.npy
+*.pt
+*.h5
+*.pkl
+*.parquet
+*.zip
+*.rar
+mouadh/
+Lib/
+site-packages/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+embedding_results/
+datasets/
+New folder/
+glove*/
+merged_data*
+load_with_textual*
+bbc_dataset*
+filtered_dataset*
+final_dataset*
