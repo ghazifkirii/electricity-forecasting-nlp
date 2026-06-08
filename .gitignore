@@ -1,27 +1,27 @@
-﻿*.csv
-*.txt
+﻿# Virtual environment ONLY - be specific
+Mouadh/mouadh/
+Mouadh/Lib/
+
+# Large data files
+*.csv
 *.dll
 *.npy
-*.pt
 *.h5
 *.pkl
 *.parquet
 *.zip
 *.rar
-mouadh/
-Lib/
-site-packages/
-venv/
-env/
+
+# GloVe
+*.txt
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
 .ipynb_checkpoints/
-embedding_results/
-datasets/
-New folder/
-glove*/
-merged_data*
-load_with_textual*
-bbc_dataset*
-filtered_dataset*
-final_dataset*
+
+# Large specific folders
+Mouadh/embedding_results/
+Mouadh/datasets/
+Mouadh/New folder/
